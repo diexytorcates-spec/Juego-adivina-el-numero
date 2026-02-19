@@ -1,0 +1,91 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    background-color: #282c34; /* Fondo oscuro */
+    color: #e0e0e0; /* Texto claro */
+}
+
+.container {
+    background-color: #3a3f47;
+    padding: 30px 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    max-width: 500px;
+    width: 90%;
+}
+
+h1 {
+    color: #61dafb; /* Un color vibrante para el título */
+    margin-bottom: 20px;
+}
+
+p {
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+
+.guess-input {
+    margin: 25px 0;
+    display: flex;
+    justify-content: center;
+    gap: 10px; /* Espacio entre el input y el botón */
+}
+
+#guessField {
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    width: 120px;
+    font-size: 1em;
+    background-color: #555c66;
+    color: #e0e0e0;
+}
+
+#guessField::placeholder {
+    color: #bbbbbb;
+}
+
+button {
+    background-color: #61dafb;
+    color: #282c34;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #21a1f1;
+}
+
+.message {
+    font-weight: bold;
+    margin-top: 20px;
+    min-height: 20px; /* Para evitar que la página "salte" */
+}
+
+.attempts {
+    font-size: 0.9em;
+    margin-top: 15px;
+}
+
+#resetButton {
+    background-color: #f44336; /* Color rojo para reiniciar */
+    color: white;
+    margin-top: 25px;
+}
+
+#resetButton:hover {
+    background-color: #d32f2f;
+}
+
+.hidden {
+    display: none;
+}
